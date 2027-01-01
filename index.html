@@ -1,18 +1,18 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Śabdarūpa — 14 Declensions in 60 Days</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Noto Serif Devanagari',serif;background:#FDF6EC;color:#2b2118;line-height:1.5}
-header{background:linear-gradient(135deg,#C0392B,#E67E22);color:#fff;padding:28px 18px;text-align:center}
-h1{margin:0;font-size:clamp(28px,6vw,44px)}header p{margin:6px 0 0;opacity:.95}
-main{max-width:980px;margin:auto;padding:16px}
-.card{background:#fff;border:1px solid #ead9c2;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 2px 8px #0001}
-.bar{height:22px;background:#f0e2cf;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#E67E22,#C0392B);width:0;transition:.3s}
-input[type=search],input[type=text],input[type=number],textarea{width:100%;padding:11px;border:1px solid #d8c3a5;border-radius:9px;font:inherit;background:#fffdf8}
-button{background:#C0392B;color:#fff;border:0;padding:10px 16px;border-radius:9px;font:inherit;cursor:pointer;margin:4px}button.alt{background:#E67E22}
-nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px}nav a{color:#C0392B;font-weight:bold}
-table{width:100%;border-collapse:collapse;font-size:clamp(17px,3.4vw,22px)}th,td{border:1px solid #ead9c2;padding:8px;text-align:center}th{background:#fdf0dd}td:first-child{text-align:left;font-size:.78em;color:#6b5540}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Noto Serif Devanagari',serif;background:#FDF6EC;color:#2b2118;line-height:1.35}
+header{background:linear-gradient(135deg,#C0392B,#E67E22);color:#fff;padding:10px 12px;text-align:center;position:sticky;top:0;z-index:5}
+h1{margin:0;font-size:clamp(24px,6vw,36px);line-height:1.1}header p{margin:2px 0 0;opacity:.95;font-size:14px}h2{margin:4px 0 8px;font-size:20px}p{margin:6px 0}
+main{max-width:980px;margin:auto;padding:8px}
+.card{background:#fff;border:1px solid #ead9c2;border-radius:12px;padding:10px;margin:8px 0;box-shadow:0 1px 4px #0001}details.card summary{font-weight:700;font-size:18px;cursor:pointer;color:#C0392B}
+.bar{height:14px;background:#f0e2cf;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#E67E22,#C0392B);width:0;transition:.3s}
+input[type=search],input[type=text],input[type=number],textarea{width:100%;padding:8px;border:1px solid #d8c3a5;border-radius:9px;font:inherit;background:#fffdf8}
+button{background:#C0392B;color:#fff;border:0;padding:7px 12px;border-radius:9px;font:inherit;cursor:pointer;margin:3px}button.alt{background:#E67E22}
+nav{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:6px 0;padding:4px 2px;position:sticky;top:64px;background:#FDF6EC;z-index:4}nav a{color:#C0392B;font-weight:bold;white-space:nowrap;background:#fff;border:1px solid #ead9c2;border-radius:99px;padding:4px 10px;text-decoration:none;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:clamp(21px,5.2vw,30px);line-height:1.25}th,td{border:1px solid #ead9c2;padding:4px 3px;text-align:center}th{background:#fdf0dd;font-size:.62em;position:sticky;top:0}.chips{display:flex;gap:5px;overflow-x:auto;padding:6px 0}.chip{flex:none;width:38px;height:38px;border-radius:50%;padding:0;background:#fff;color:#C0392B;border:1.5px solid #E67E22;font-weight:700}.chip.on{background:#C0392B;color:#fff}td:first-child{text-align:center;font-size:.85em;color:#6b5540;font-weight:700;width:2.2em}
 .scroll{overflow-x:auto}.pattern h2{color:#C0392B;margin-bottom:2px}.same{color:#6b5540;margin-top:0}
-.day{display:flex;gap:10px;padding:10px;border-bottom:1px solid #f0e2cf;align-items:flex-start}.day.done{opacity:.55}.day.done .focus{text-decoration:line-through}
+.day{display:flex;gap:8px;padding:6px 4px;font-size:15px;border-bottom:1px solid #f0e2cf;align-items:flex-start}.day.done{opacity:.55}.day.done .focus{text-decoration:line-through}
 .day input{width:22px;height:22px;flex:none;margin-top:3px}.badge{background:#E67E22;color:#fff;border-radius:99px;padding:1px 9px;font-size:.85em;white-space:nowrap}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}label{font-weight:bold}
 @media print{header{background:#fff;color:#000}button,nav,input[type=search]{display:none}.card{box-shadow:none;break-inside:avoid}body{background:#fff}}
@@ -24,10 +24,10 @@ table{width:100%;border-collapse:collapse;font-size:clamp(17px,3.4vw,22px)}th,td
 <p>Progress is saved in this browser (localStorage) on this device.</p>
 <button onclick="exportData()">Export progress</button><button class="alt" onclick="importData()">Import</button><button onclick="resetData()">Reset</button>
 <input type="file" id="file" accept=".json" hidden></section>
-<section class="card"><h2>How to use</h2><ol><li>Chant today's table aloud row-wise, then column-wise.</li><li>Write it once from memory; mark errors.</li><li>Produce 10 random cells. Identify 10 forms (all possibilities).</li><li>Transfer: decline one new word of same pattern, 5 cells.</li></ol>
-<p><b>Traps:</b> राम vs फल प्रथमा/द्वितीया · अग्नीन् vs मतीः · गुरून् vs धेनूः · नदीभ्याम् vs मतिभ्याम् · पितरौ (short अर्) · neuter -न्- stem (वारिणा, मधुना) · णत्व रामेण, गुरुणा.</p></section>
-<section class="card" id="plan"><h2>60-day plan</h2><div id="days"></div></section>
-<section class="card" id="tables"><h2>14 tables</h2><input type="search" id="q" placeholder="Search pattern, word or form… e.g. नदी, गुरु, रामेण" oninput="renderPatterns()"><div id="patterns"></div></section>
+<details class="card"><summary>How to use</summary><ol><li>Chant today's table aloud row-wise, then column-wise.</li><li>Write it once from memory; mark errors.</li><li>Produce 10 random cells. Identify 10 forms (all possibilities).</li><li>Transfer: decline one new word of same pattern, 5 cells.</li></ol>
+<p><b>Traps:</b> राम vs फल प्रथमा/द्वितीया · अग्नीन् vs मतीः · गुरून् vs धेनूः · नदीभ्याम् vs मतिभ्याम् · पितरौ (short अर्) · neuter -न्- stem (वारिणा, मधुना) · णत्व रामेण, गुरुणा.</p></details>
+<details class="card" id="plan"><summary>60-day plan</summary><div id="days"></div></details>
+<section class="card" id="tables"><h2>14 tables</h2><div class="chips" id="chips"></div><input type="search" id="q" placeholder="Search pattern, word or form… e.g. नदी, गुरु, रामेण" oninput="renderPatterns()"><div id="patterns"></div></section>
 <section class="card" id="tests"><h2>Weekly test scores (%)</h2><p>Pass ≥90%. Days 7, 14, 21, 28, 35, 42, 49, 56, Final 59–60.</p><div class="grid" id="scores"></div></section>
 <section class="card" id="errors"><h2>Error log</h2><textarea id="errlog" rows="8" placeholder="Date | form I wrote | correct | pattern | why"></textarea></section>
 <section class="card"><h2>Daily exercises</h2><p><b>Identify:</b> रामेभ्यः · लतायाम् · फलानि · नद्यै · अग्नीन् · गुरुषु · मत्याः · पितुः · मातॄः · धेन्वा · वारिणि · मधूनाम् · वध्वौ · धातृणी</p>
@@ -42,8 +42,8 @@ const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
 function renderDays(){days.innerHTML=DATA.plan.map(d=>`<div class="day ${S.days[d.day]?'done':''}"><input type="checkbox" ${S.days[d.day]?'checked':''} onchange="toggleDay(${d.day},this.checked)"><span class="badge">Day ${d.day}</span><div><div class="focus">${d.focus}</div><small>Revision: ${d.revision}</small></div></div>`).join('');updatePct()}
 function toggleDay(n,v){S.days[n]=v;save();renderDays()}
 function updatePct(){let done=Object.values(S.days).filter(Boolean).length,p=Math.round(done/60*100);fill.style.width=p+'%';pct.textContent=`${done} / 60 days · ${p}%`}
-function renderPatterns(){let q=document.getElementById('q').value.trim().toLowerCase();
-patterns.innerHTML=DATA.patterns.filter(p=>!q||JSON.stringify(p).toLowerCase().includes(q)).map(p=>`<article class="pattern"><h2>${p.n}. ${p.title}</h2><p class="same">Same pattern: ${p.same}</p><div class="scroll"><table><tr><th>विभक्तिः</th><th>एकवचनम्</th><th>द्विवचनम्</th><th>बहुवचनम्</th></tr>${p.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div></article>`).join('')||'<p>No match.</p>'}
+let SEL=1;function pick(n){SEL=n;document.getElementById('q').value='';renderPatterns()}function renderPatterns(){let q=document.getElementById('q').value.trim().toLowerCase();chips.innerHTML=DATA.patterns.map(p=>`<button class="chip ${p.n==SEL&&!q?'on':''}" onclick="pick(${p.n})">${p.n}</button>`).join('');
+patterns.innerHTML=DATA.patterns.filter(p=>q?JSON.stringify(p).toLowerCase().includes(q):p.n==SEL).map(p=>`<article class="pattern"><h2>${p.n}. ${p.title}</h2><p class="same">Same pattern: ${p.same}</p><div class="scroll"><table><tr><th>विभक्तिः</th><th>एकवचनम्</th><th>द्विवचनम्</th><th>बहुवचनम्</th></tr>${p.rows.map((r,i)=>`<tr><td>${i<7?i+1:'S'}</td>${r.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div></article>`).join('')||'<p>No match.</p>'}
 scores.innerHTML=[7,14,21,28,35,42,49,56,'Final'].map(d=>`<label>Day ${d}<input type="number" min="0" max="100" value="${S.scores[d]||''}" onchange="S.scores['${d}']=this.value;save()"></label>`).join('');
 errlog.value=S.errlog||'';errlog.oninput=()=>{S.errlog=errlog.value;save()};
 function exportData(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:'application/json'}));a.download='shabdarupa-progress.json';a.click()}
